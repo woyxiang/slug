@@ -1,13 +1,13 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.3",
     "description": "Free and open-source screen sharing for private live streams with friends",
     "homepage": "https://piik.tv",
     "license": "MIT",
     "notes": "Piik App stores its configuration in %APPDATA%\\Piik.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TNTcraftHIM/Piik/releases/download/v3.0.1/piik-app-windows-amd64.zip",
-            "hash": "20f4a0316ef0948319c9e332cc0cf437b31806ec093e3cc412958185ffb7ad8a"
+            "url": "https://github.com/TNTcraftHIM/Piik/releases/download/v3.0.3/piik-app-windows-amd64.zip",
+            "hash": "da26d681ff92eb934dbc71f80f6e1a2380f09297f6789d473e71522610e748c2"
         }
     },
     "bin": "piik-app.exe",
