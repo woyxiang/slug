@@ -1,0 +1,33 @@
+{
+    "version": "1.10.0",
+    "description": "Coding agent CLI with read, bash, edit, write tools and session management",
+    "homepage": "https://github.com/earendil-works/pi",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.10.0.tgz#/metadata.json",
+            "hash": "sha1:7a30888a2a470133b82d73ef857e7a316d006c43"
+        }
+    },
+    "depends": "bun",
+    "installer": {
+        "script": "bun add --global --exact --ignore-scripts \"@earendil-works/pi-coding-agent@$version\""
+    },
+    "uninstaller": {
+        "script": [
+            "bun remove --global @earendil-works/pi-coding-agent",
+            "Remove-Item -ErrorAction SilentlyContinue \"$(bun pm bin -g)\\pi.exe\", \"$(bun pm bin -g)\\pi.bunx\""
+        ]
+    },
+    "checkver": {
+        "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/latest",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-$version.tgz#/metadata.json",
+        "hash": {
+            "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/$version",
+            "jsonpath": "$.dist.shasum"
+        }
+    }
+}
