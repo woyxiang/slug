@@ -1,12 +1,12 @@
 {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "description": "Coding agent CLI with read, bash, edit, write tools and session management",
     "homepage": "https://github.com/earendil-works/pi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.10.0.tgz#/metadata.json",
-            "hash": "sha1:7a30888a2a470133b82d73ef857e7a316d006c43"
+            "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.11.0.tgz#/metadata.json",
+            "hash": "sha1:12922e5f21489b7a92766b3d0f691b29053f5e33"
         }
     },
     "depends": "bun",
