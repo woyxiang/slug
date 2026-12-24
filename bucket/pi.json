@@ -5,18 +5,16 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.11.0.tgz#/metadata.json",
+            "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/latest#/metadata.json",
             "hash": "sha1:12922e5f21489b7a92766b3d0f691b29053f5e33"
         }
     },
-    "depends": "bun",
     "installer": {
-        "script": "bun add --global --exact --ignore-scripts \"@earendil-works/pi-coding-agent@$version\""
+        "script": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@$version\""
     },
     "uninstaller": {
         "script": [
-            "bun remove --global @earendil-works/pi-coding-agent",
-            "Remove-Item -ErrorAction SilentlyContinue \"$(bun pm bin -g)\\pi.exe\", \"$(bun pm bin -g)\\pi.bunx\""
+            "npm uninstall -g @earendil-works/pi-coding-agent"
         ]
     },
     "checkver": {
@@ -24,10 +22,6 @@
         "jsonpath": "$.version"
     },
     "autoupdate": {
-        "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-$version.tgz#/metadata.json",
-        "hash": {
-            "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/$version",
-            "jsonpath": "$.dist.shasum"
-        }
+        "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/latest#/metadata.json"
     }
 }
