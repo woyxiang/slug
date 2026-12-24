@@ -6,16 +6,14 @@
     "architecture": {
         "64bit": {
             "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/latest#/metadata.json",
-            "hash": "sha1:12922e5f21489b7a92766b3d0f691b29053f5e33"
+            "hash": "7903a8108d658d5c42b0b17bc52c6eab24ee1ababb8cc5632527461f59b8ed93"
         }
     },
     "installer": {
         "script": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@$version\""
     },
     "uninstaller": {
-        "script": [
-            "npm uninstall -g @earendil-works/pi-coding-agent"
-        ]
+        "script": "npm uninstall -g @earendil-works/pi-coding-agent"
     },
     "checkver": {
         "url": "https://registry.npmjs.org/@earendil-works%2Fpi-coding-agent/latest",
