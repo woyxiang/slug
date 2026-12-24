@@ -11,10 +11,10 @@
     },
     "depends": "bun",
     "installer": {
-        "script": "bun add --global --exact \"@agegr/pi-web@$version\""
+        "script": "npm install -g \"@agegr/pi-web@$version\""
     },
     "uninstaller": {
-        "script": "bun remove --global @agegr/pi-web"
+        "script": "npm uninstall -g @agegr/pi-web"
     },
     "checkver": {
         "url": "https://registry.npmjs.org/@agegr%2Fpi-web/latest",

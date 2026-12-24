@@ -10,7 +10,7 @@
         }
     },
     "installer": {
-        "script": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@$version\""
+        "script": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@$version"
     },
     "uninstaller": {
         "script": "npm uninstall -g @earendil-works/pi-coding-agent"
