@@ -1,16 +1,16 @@
 {
-    "version": "15.0.10",
+    "version": "15.0.11",
     "description": "Reverse proxy tool to access Steam Community in mainland China.",
     "homepage": "https://www.dogfight360.com/blog/18682/",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://www.dogfight360.com/Usbeam/V15/Steamcommunity_302_15.0.10_Windows_x64.zip",
-            "hash": "3f9cd06c1c531b6f476454aeace682bba5def5296c333a251d29b08d1cc96843"
+            "url": "https://www.dogfight360.com/Usbeam/V15/Steamcommunity_302_15.0.11_Windows_x64.zip",
+            "hash": "1f496416a0c740f5e37525d0545c049102e5c4b9258e5456a2d42a2e242734af"
         },
         "arm64": {
-            "url": "https://www.dogfight360.com/Usbeam/V15/Steamcommunity_302_15.0.10_Windows_arm64.zip",
-            "hash": "84d9df89d5172f173451254dd54d3733c9f981e1e9837e1b67d4b78a2585edd8"
+            "url": "https://www.dogfight360.com/Usbeam/V15/Steamcommunity_302_15.0.11_Windows_arm64.zip",
+            "hash": "34cf25ff0a9ed6bfe1efd90bf2e5b1f44b27a95d5384ccaecdcd8d8d449aeb6b"
         }
     },
     "extract_dir": "Steamcommunity_302",
