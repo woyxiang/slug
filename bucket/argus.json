@@ -13,6 +13,7 @@
             "hash": "0375369c7f4e1148324c49e0c0088f4eb6b1fd41f7a40bdb796fa14bdf45732b"
         }
     },
+    "bin": "argus.exe",
     "shortcuts": [
         [
             "argus.exe",
