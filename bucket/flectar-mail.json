@@ -1,0 +1,32 @@
+{
+    "version": "0.1.0-beta.2",
+    "description": "A native email client focused on speed and low memory usage.",
+    "homepage": "https://flectar.com/mail/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-windows-x64.zip",
+            "hash": "76a160d42b161e7d5da3b6a320a9b7840eb5d12c4e3efa384c3492eb791797ae"
+        }
+    },
+    "shortcuts": [
+        [
+            "flectar-mail.exe",
+            "Flectar Mail"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/flectar/mail/releases.atom",
+        "regex": "Repository/\\d+/v(.+?)<"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
