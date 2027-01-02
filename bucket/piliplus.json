@@ -1,10 +1,10 @@
 {
-    "version": "2.2.1",
+    "version": "2.2.2",
     "description": "使用Flutter开发的BiliBili第三方客户端",
     "homepage": "https://github.com/bggRGjQaUbCoE/PiliPlus",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_windows_2.2.1%2B5655_x64_portable.zip",
-    "hash": "691913799339c6935ecb86910843feb417cda213d5be23ad0e9841eb2e67de06",
+    "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_windows_2.2.2%2B5791_x64_portable.zip",
+    "hash": "360938f39d609fc8e25cef6035be41f937547bda7ff9ec16f1b3c8db895cfa3b",
     "extract_dir": "PiliPlus-Win",
     "installer": {
         "script": [
